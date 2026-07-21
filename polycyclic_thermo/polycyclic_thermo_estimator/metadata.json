@@ -1,0 +1,4 @@
+{
+  "name": "chemprop_polycyclic_thermo",
+  "properties_estimated": ["H298", "S298", "Cpdata"]
+}
